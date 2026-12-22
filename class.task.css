@@ -1,0 +1,341 @@
+*{
+    margin: 0;
+}
+
+
+.box{
+    box-shadow: 0px 1px 1px lightgray;
+}
+.box1{
+    display: flex;
+}
+.box2{
+    padding: 20px 0;
+    padding-left: 150px;
+}
+.box3{
+    color: #57b18a;
+    padding-top: 25px;
+    padding-left: 15px;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+}
+.box4{
+    padding-left: 380px;
+    font-family: sans-serif;
+    padding-top: 30px;
+    font-weight: 100;
+}
+.box5 button{
+    display: flex;
+    margin-left: 30px;
+    margin-top: 25px;
+    font-family: sans-serif;
+    color: #57b18a;
+    border: 1px solid lightgray;
+    background-color: white;
+}
+.box5 p{
+    padding-top: 4px;
+    padding-right: 10px;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.box6{
+    display: flex;
+    font-family: sans-serif;
+    gap: 75px;
+    font-size: 14px;
+    padding: 10px;
+}
+.box7{
+    padding-left: 145px;
+}
+
+
+
+
+
+
+
+
+.box21{
+    display: flex;
+    gap: 100px;
+}
+.box22{
+    padding-top: 50px;
+    padding-left: 150px;
+}
+.box23{
+    font-family: sans-serif;
+    font-size: 25px;
+    padding-bottom: 25px;
+}
+.box24{
+    font-family: sans-serif;
+    line-height: 25px;
+    padding-bottom: 15px;
+}
+.box25{
+    font-family: sans-serif;
+    line-height: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.part{
+    background-color: #f9f8fe;
+}
+.part1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+.part2{
+    width: 40%;
+    background-color: #ffe3d8;
+    font-family: sans-serif;
+}
+.part3{
+    font-weight: 100;
+    padding: 40px 0;
+    font-family: sans-serif;
+}
+.part5{
+    width: 40%;
+    background-color: #ddefe8;
+    font-family: sans-serif;
+}
+.part6{
+    font-weight: 100;
+    padding: 40px 0;
+    font-family: sans-serif;
+}
+
+
+
+
+
+.part8{
+    width: 81.5%;
+    background-color: #fff2cb;   
+    margin-left: 124px;
+    margin-top: 25px;
+}
+.part9{
+    justify-content: center;
+    text-align: center;
+}
+.part10{
+    padding: 30px 0;
+    font-family: sans-serif;
+    font-weight: 200;
+}
+.part11{
+    display: flex;
+}
+.part13{
+    padding-left: 120px;
+}
+.part14{
+    text-align: end;
+    justify-content: end;
+    align-items: center;
+    padding-left: 80px;
+}
+
+
+
+
+
+
+
+
+.part15{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+.part16{
+    width: 40%;
+    background-color: #e6e6f3;
+    font-family: sans-serif;
+}
+
+.part17{
+    font-weight: 100;
+    padding: 40px 0;
+    font-family: sans-serif;
+}
+.part19{
+    width: 40%;
+    background-color: #ffe3d8;
+    font-family: sans-serif;
+}
+
+.part20{
+    font-weight: 100;
+    padding: 40px 0;
+    font-family: sans-serif;
+}
+
+
+
+
+
+
+
+.part22{
+    width: 81%;
+    margin: 0 auto;
+    font-family: sans-serif;
+    background-color: #ddefe8;
+    margin-top: 40px;
+}
+.part23{
+    padding: 36px 40px 28px;
+}
+.part24{
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.50;
+    margin: 0;
+}
+.part25{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+}
+
+
+
+
+
+
+
+
+
+
+.part28{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+    margin-bottom: 70px;
+}
+.part29{
+    width: 40%;
+    background-color: #fff2cb;
+    font-family: sans-serif;
+}
+.part30{
+    font-weight: 100;
+    padding: 40px 0;
+    font-family: sans-serif;
+}
+.part32{
+    width: 40%;
+    background-color: #e6e6fc;
+    font-family: sans-serif;
+}
+
+.part33{
+    font-weight: 100;
+    padding: 40px 0;
+    font-family: sans-serif;
+}
+
+
+
+
+
+
+
+
+.link{
+    background-color: #ddefe8;
+    display: flex;
+}
+.link1{
+    padding-top: 70px;
+    padding-left: 120px;
+    font-family: sans-serif;
+    padding-bottom: 70px;
+}
+.link2{
+    padding-bottom: 15px;
+}
+.link3{
+    padding-bottom: 8px;
+}
+.link5{
+    padding-left: 200px;
+    padding-top: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.link10{
+    display: flex;
+    gap: 70px;
+    padding-top: 15px;
+    padding-left: 120px;
+}
+.link12{
+    display: flex;
+}
